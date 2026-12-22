@@ -1,0 +1,25 @@
+<!-- ==========================================================================
+         MODAL 3: CEK PESANAN / ORDER LOOKUP MODAL
+         ========================================================================== -->
+    <div id="lookup-modal" class="fixed inset-0 z-50 hidden bg-charcoal/75 flex items-center justify-center p-4">
+        <div class="bg-cream-bg border border-charcoal rounded w-full max-w-lg overflow-hidden">
+            <div class="bg-cream-deep border-b border-charcoal px-5 py-4 flex items-center justify-between">
+                <h3 class="font-display font-bold text-lg text-charcoal">Cek Status & Kode E-Ticket</h3>
+                <button onclick="closeOrderLookupModal()" class="btn-flat-outline px-2.5 py-1 rounded font-mono text-xs uppercase">Tutup</button>
+            </div>
+            <div class="p-5 sm:p-6 space-y-4">
+                <p class="text-xs text-charcoal-muted leading-relaxed">
+                    Masukkan kode E-Ticket (contoh: <code class="font-mono bg-cream-deep px-1">TKT-2026-DEMO</code> atau kode yang baru saja Anda pesan) untuk memverifikasi keaslian tiket.
+                </p>
+                <div class="flex gap-2">
+                    <input id="lookup-code-input" type="text" value="TKT-2026-DEMO" placeholder="TKT-2026-XXXX" class="flex-1 px-3 py-2.5 bg-cream-surface border border-charcoal rounded font-mono text-sm uppercase">
+                    <button onclick="verifyTicketCode()" class="btn-flat-dark px-5 py-2.5 rounded font-mono text-xs uppercase font-semibold">
+                        Verifikasi
+                    </button>
+                </div>
+                <div id="lookup-result-box" class="bg-cream-surface border border-charcoal rounded p-4 text-xs space-y-2">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </div>
+    </div>

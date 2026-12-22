@@ -1,0 +1,11 @@
+<!-- LOGIN / REGISTER -->
+<div id="auth-modal" class="fixed inset-0 z-[70] hidden bg-charcoal/80 flex items-center justify-center p-4">
+ <div class="bg-cream-bg border border-charcoal rounded w-full max-w-md p-6 space-y-4">
+  <div class="flex items-center justify-between"><h3 class="font-display text-xl font-bold">Akun Tiketin</h3><button onclick="closeAuthModal()" class="btn-flat-outline px-3 py-1 rounded text-xs">Tutup</button></div>
+  <p class="text-xs text-charcoal-muted">Masuk menggunakan alamat email. Email yang sama digunakan sebagai email pemesan tiket.</p>
+  <input id="auth-email" type="email" class="w-full border border-charcoal rounded p-3 bg-cream-surface text-sm" placeholder="Alamat email" autocomplete="email">
+  <input id="auth-password" type="password" class="w-full border border-charcoal rounded p-3 bg-cream-surface text-sm" placeholder="Password">
+  <div class="flex gap-2"><button onclick="loginAccount()" class="flex-1 btn-flat-rust p-3 rounded text-sm font-bold">Login</button><button onclick="registerAccount()" class="flex-1 btn-flat-outline p-3 rounded text-sm font-bold">Daftar User</button></div>
+  <p class="text-[11px] text-charcoal-muted">Demo admin: <b>admin@tiketin.id</b> · password <b>admin123</b>. Pendaftaran hanya untuk akun user.</p>
+ </div>
+</div>

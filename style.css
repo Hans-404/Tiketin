@@ -1,0 +1,135 @@
+/* ==========================================================================
+           STRICT FLAT MINIMALIST CREAM THEME RULES
+           Zero box-shadows, zero gradients, zero 3D transforms on hover.
+           ========================================================================== */
+        * {
+            box-shadow: none !important;
+            text-shadow: none !important;
+        }
+
+        body {
+            background-color: #FAF7F0;
+            color: #191817;
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        /* Custom Flat Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF7F0;
+            border-left: 1px solid #191817;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #191817;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #C84B31;
+        }
+
+        /* Flat Hover Transitions (Colors & Borders ONLY) */
+        .flat-transition {
+            transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+
+        /* Flat Button Styles */
+        .btn-flat-dark {
+            background-color: #191817;
+            color: #FAF7F0;
+            border: 1px solid #191817;
+            transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+        .btn-flat-dark:hover {
+            background-color: #C84B31;
+            border-color: #C84B31;
+            color: #FAF7F0;
+        }
+
+        .btn-flat-rust {
+            background-color: #C84B31;
+            color: #FAF7F0;
+            border: 1px solid #191817;
+            transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+        .btn-flat-rust:hover {
+            background-color: #191817;
+            color: #FAF7F0;
+            border-color: #191817;
+        }
+
+        .btn-flat-outline {
+            background-color: #FAF7F0;
+            color: #191817;
+            border: 1px solid #191817;
+            transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+        .btn-flat-outline:hover {
+            background-color: #191817;
+            color: #FAF7F0;
+        }
+
+        .btn-flat-sand {
+            background-color: #F3EDE2;
+            color: #191817;
+            border: 1px solid #191817;
+            transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+        .btn-flat-sand:hover {
+            background-color: #E8E0D0;
+            color: #191817;
+        }
+
+        /* Filter Pill Active State */
+        .filter-pill.active {
+            background-color: #191817;
+            color: #FAF7F0;
+            border-color: #191817;
+        }
+
+        /* Concert Card Flat Hover */
+        .concert-card {
+            background-color: #F3EDE2;
+            border: 1px solid #191817;
+            transition: background-color 0.15s ease, border-color 0.15s ease;
+        }
+        .concert-card:hover {
+            background-color: #E8E0D0;
+        }
+
+        /* Schedule Row Flat Hover */
+        .schedule-row {
+            transition: background-color 0.15s ease, color 0.15s ease;
+        }
+        .schedule-row:hover {
+            background-color: #E8E0D0;
+        }
+
+        /* Ticket Perforation Dashed Line */
+        .ticket-divider {
+            border-top: 1px dashed #191817;
+        }
+
+        /* High-Contrast Monochrome + Warm Cream Image Filter */
+        .rock-visual {
+            filter: grayscale(100%) contrast(115%) sepia(18%);
+            transition: filter 0.2s ease;
+        }
+        .concert-card:hover .rock-visual {
+            filter: grayscale(20%) contrast(105%) sepia(10%);
+        }
+
+        /* Form Input Focus without Glow */
+        input:focus, select:focus, textarea:focus {
+            outline: none !important;
+            border-color: #C84B31 !important;
+            background-color: #FAF7F0 !important;
+        }
+    
+        .desktop-auth-action:not(.hidden) { display: none; }
+        @media (min-width: 768px) { .desktop-auth-action:not(.hidden) { display: inline-flex; align-items: center; } }
+
+body{font-family:Arial,sans-serif;background:#f7f4ed;color:#191817;padding:28px}.ticket{max-width:560px;margin:auto;background:white;border:1px solid #222;border-radius:16px;padding:26px}.top{display:flex;justify-content:space-between;font-weight:bold;color:#b52e59}.band{background:#c51f55;color:white;text-align:center;padding:14px;font-size:22px;font-weight:bold;margin:22px 0}.muted{color:#666;font-size:12px}.code{text-align:center;font-weight:bold;letter-spacing:1px;margin:18px}.qr{display:flex;justify-content:center;margin:16px}.row{border-top:1px solid #ddd;padding:14px 0;line-height:1.6}.print{text-align:center;margin:20px}@media print{.print{display:none}body{padding:0}}
